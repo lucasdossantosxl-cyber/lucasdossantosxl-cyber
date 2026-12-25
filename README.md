@@ -25,3 +25,11 @@ Estudo **SRE e DevOps** e aprendo construindo: monitoramento, automações e API
 **Observabilidade:** Prometheus, Grafana  
 **Infraestrutura e CI:** Docker, GitHub Actions  
 **APIs e dados:** FastAPI, Flask, SQLite
+
+## Destaque: dashboard de SLO
+
+[![Dashboard de SLO no Grafana durante uma falha simulada](https://raw.githubusercontent.com/lucasdossantosxl-cyber/healthcheck-prometheus/main/docs/slo-falha.png)](https://github.com/lucasdossantosxl-cyber/healthcheck-prometheus)
+
+Disponibilidade, error budget e burn rate no Grafana, com dados do Prometheus. A imagem mostra uma falha simulada: o serviço cai, o alerta dispara e o dashboard registra o impacto.
+
+[Como funciona](https://github.com/lucasdossantosxl-cyber/healthcheck-prometheus/blob/main/docs/DASHBOARD_SLO.md)
